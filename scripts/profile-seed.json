@@ -1,0 +1,9 @@
+{
+  "languages": [["TypeScript", 42], ["JavaScript", 37], ["CSS", 13], ["HTML", 4], ["C++", 3]],
+  "projects": [
+    {"name":"AnnaSagar","description":"Time-boxed community food sharing with safety guardrails.","language":"TypeScript","stars":0,"updated":"active"},
+    {"name":"Robotic-Arm","description":"Browser control for a physical robotic arm over Wi-Fi.","language":"Python + TypeScript","stars":0,"updated":"active"},
+    {"name":"MeetOnMemory","description":"Searchable meeting memory with summaries and semantic search.","language":"JavaScript","stars":0,"updated":"active"},
+    {"name":"AIVA_CAPSTONEPROJECT","description":"Digital commerce tools for artisans and micro-entrepreneurs.","language":"JavaScript","stars":0,"updated":"active"}
+  ]
+}
